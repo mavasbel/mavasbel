@@ -16,6 +16,7 @@ Status: personal profile — index only, no install.
 | [accounts-proxy](https://github.com/mavasbel-devtools/accounts-proxy) | Local LLM proxy for Anthropic, OpenAI, Gemini, and OpenRouter endpoints. |
 | [postgres-mcp](https://github.com/mavasbel-mcp/postgres-mcp) | Read-only-by-default PostgreSQL MCP server with layered write gate. |
 | [opencode-session-manager](https://github.com/mavasbel-devtools/opencode-session-manager) | Opencode session tools: TUI browser, Magic Context sync, offline compaction. |
+| [agent-harness](https://github.com/mavasbel-devtools/agent-harness) | OpenCode agent harness: skills, templates, profiles and validation tooling. |
 | [bedrock-guardrails-chatbot](https://github.com/mavasbel-research/bedrock-guardrails-chatbot) | Local Bedrock chatbot experiment with Guardrails, CLI, React web UI and SQLite sessions. |
 
 ## Organizations

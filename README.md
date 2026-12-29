@@ -22,6 +22,9 @@ I build AI and LLM tooling, full-stack applications, developer tooling and forma
 
 ## Featured work
 
+### [redirector-portfolio](https://github.com/mavasbel/redirector-portfolio) — Redirector / MumuTags platform showcase
+A full-stack multi-tenant link-redirection and smart-tag platform: React + Vite + Apollo administration console, Express + Apollo GraphQL API, standalone redirect engine, MongoDB persistence, Stripe and OpenPay billing, and role-based access control, with live application screenshots and 142 OpenPencil design frames.
+
 ### [agent-harness](https://github.com/mavasbel-devtools/agent-harness) — versioned OpenCode agent harness
 The source of an agent harness: rules, planner and builder profiles, twelve skills with their templates, and validation and installation tooling. It installs into an OpenCode configuration directory from one command.
 

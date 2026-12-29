@@ -45,7 +45,7 @@ Notebook-driven cluster definitions for Cassandra, MongoDB, Hadoop, Hive, Spark,
 
 ---
 
-## Credibility
+## Research
 
 **Selected publications**
 

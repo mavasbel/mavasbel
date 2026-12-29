@@ -1,6 +1,6 @@
 # Marco Augusto Vásquez Beltrán
 
-**Software engineer · Researcher · Adjunct professor**
+**Research software engineer · Adjunct professor**
 
 I build AI and LLM tooling, full-stack applications, developer tooling and formally verified mathematical software — from local LLM proxies and MCP servers to Lean 4 proofs, control-systems models and gated project starters.
 
